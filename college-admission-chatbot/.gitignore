@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Vector DB (re-generated locally)
+embeddings/
+
+# OS
+.DS_Store
+Thumbs.db
